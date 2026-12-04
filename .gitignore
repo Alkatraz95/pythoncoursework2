@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.coverage
+venv/
+.venv/
+project_all.txt
+.idea/
